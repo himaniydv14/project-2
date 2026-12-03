@@ -1,0 +1,27 @@
+ #student-card {
+            width: 300px;
+            padding: 25px;
+            border: 2px solid black;
+            margin: 50px auto;
+            background-color: lightblue;
+            text-align: center;
+            border-radius: 10px;
+        }
+        .student-name {
+            color: darkblue;
+            font-size: 25px;
+            font-weight: bold;
+        }
+        .student-info {
+            color: black;
+            font-size: 17px;
+        }
+        .btn {
+            background-color: darkblue;
+            color: white;
+            padding: 10px 20px;
+            border: 2px solid navy;
+            margin: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
